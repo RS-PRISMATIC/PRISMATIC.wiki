@@ -12,4 +12,4 @@ Notes while troubleshooting workflow
 * I got this 'dylib' error again but for a different package: "Error in library.dynam(lib, package, package.lib) :   shared object ‘dplyr.dylib’ not found"
     * Solution: not sure
 * "Error in library(dplyr) : there is no package called ‘dplyr’"
-    * Uninstall and re-install dplyr
+    * Solution: Uninstall and re-install dplyr
