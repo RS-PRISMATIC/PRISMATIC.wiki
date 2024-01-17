@@ -10,4 +10,6 @@ Notes while troubleshooting workflow
     * `conda install -c bioconda bioconductor-rhdf5`
     * Source: https://odin.mdacc.tmc.edu/~wwang7/tutorial_conda.html
 * I got this 'dylib' error again but for a different package: "Error in library.dynam(lib, package, package.lib) :   shared object ‘dplyr.dylib’ not found"
-    * Solution:
+    * Solution: not sure
+* "Error in library(dplyr) : there is no package called ‘dplyr’"
+    * Uninstall and re-install dplyr
