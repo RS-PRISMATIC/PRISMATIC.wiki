@@ -13,3 +13,4 @@ Notes while troubleshooting workflow
     * Solution: in the R script where the package is loaded, add a line at the top installing the package (e.g. in line 1, `install.packages("dplyr")`). Then you can remove this line
 * "Error in library(dplyr) : there is no package called ‘dplyr’"
     * Solution: Uninstall and re-install dplyr
+* When troubleshooting various errors from rpy2, preceding the function with the package (`package::function()`) in the R script helped in many cases.
