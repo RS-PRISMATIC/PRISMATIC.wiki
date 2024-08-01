@@ -14,3 +14,6 @@ Notes while troubleshooting workflow
 * "Error in library(dplyr) : there is no package called ‘dplyr’"
     * Solution: Uninstall and re-install dplyr
 * When troubleshooting various errors from rpy2, preceding the function with the package (`package::function()`) in the R script helped in many cases.
+* Error: "/lib/x86_64-linux-gnu/libm.so.6: version `GLIBC_2.35' not found (required by ./whitebox_tools) "
+    * Needed to upgrade GLIBC for whitebox
+    * solution source: https://tutorials.tinkink.net/en/linux/how-to-update-glibc.html
