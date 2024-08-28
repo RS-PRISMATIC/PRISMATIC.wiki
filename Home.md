@@ -1,4 +1,17 @@
-Welcome to the preprocessing wiki!
+Welcome to the preprocessing wiki! Here we add helpful notes and log troubleshooting 
+
+Training data sources 
+| NEON site | Inventory source | `year_inventory` | `year_aop` | notes |
+| ----------- | ----------- | ----------- | ----------- | ---------- |
+| SJER | NEON     | 2017      | 2017-03       | | 
+| SJER | NEON     | 2019      | 2019-03       | | 
+| SJER | NEON     | 2021      | 2021-03       | | 
+| SJER | UCLA | 2023      | 2021-03       | *using 2021 data until NEON releases 2023 AOP data* | 
+| SJER | UCLA/AIS | 2024      | 2021-03       | *using 2021 data until NEON releases 2024 AOP data* | 
+| SOAP | NEON     | 2019      | 2019-06       | | 
+| TEAK | NEON     | 2021      | 2021-07       | | 
+| TEAK | UCLA     | 2023      | 2021-07       | *using 2021 data until NEON releases 2023 AOP data* | 
+| TEAK | UCLA     | 2024      | 2021-07       | *using 2021 data until NEON releases 2024 AOP data* | 
 
 Notes while troubleshooting workflow
 * "Error in library.dynam(lib, package, package.lib) :   shared object ‘rlang.dylib’ not found"
