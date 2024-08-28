@@ -17,3 +17,7 @@ Notes while troubleshooting workflow
 * Error: "/lib/x86_64-linux-gnu/libm.so.6: version `GLIBC_2.35' not found (required by ./whitebox_tools) "
     * Needed to upgrade GLIBC for whitebox
     * solution source: https://tutorials.tinkink.net/en/linux/how-to-update-glibc.html
+* Error: "Error in library.dynam(lib, package, package.lib) : shared object ‘methods.dylib’ not found"
+    * solution: to main.py add `os.environ['R_HOME'] = os.path.join(os.environ['CONDA_PREFIX'], 'lib/R')`, and to inventory.py add `import rpy2.robjects as robjects` 
+    * solution source: https://github.com/rpy2/rpy2/issues/882
+    * generalized with help from https://stackoverflow.com/questions/36539623/how-do-i-find-the-name-of-the-conda-environment-in-which-my-code-is-running
