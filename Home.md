@@ -11,7 +11,7 @@ Training data sources
 | SOAP | NEON     | 2019      | 2019      | 2019-06       | | 
 | TEAK | NEON     | 2021      | 2021      | 2021-07       | | 
 | TEAK | UCLA     | 2023      | 2021      | 2021-07       | *using 2021 AOP data until NEON releases 2023 AOP data* | 
-| TEAK | UCLA     | 2024      | 2021      | 2021-07       | *using 2021 AOP data until NEON releases 2024 AOP data* | 
+| TEAK | UCLA     | 2024      | 2021      | 2021-07       | *using 2021 AOP data until NEON releases 2024 AOP data, also see shapes from Carissa that didn't overlap with imagery* | 
 
 Notes while troubleshooting workflow
 * "Error in library.dynam(lib, package, package.lib) :   shared object ‘rlang.dylib’ not found"
