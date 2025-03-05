@@ -34,3 +34,9 @@ Notes while troubleshooting workflow
     * solution: to main.py add `os.environ['R_HOME'] = os.path.join(os.environ['CONDA_PREFIX'], 'lib/R')`, and to inventory.py add `import rpy2.robjects as robjects` 
     * solution source: https://github.com/rpy2/rpy2/issues/882
     * generalized with help from https://stackoverflow.com/questions/36539623/how-do-i-find-the-name-of-the-conda-environment-in-which-my-code-is-running
+* Error "6: package ‘methods’ in options("defaultPackages") was not found"
+    * Solution: Had conflicting R versions on my system versus my Conda environment.
+    * Both were set to 4.3.3, and then the error disappeared.
+* Error "(seaborn/fiona/r-neonutilities) not found"
+    * Solution: Conda Forge installed seaborn, fiona, and r-neonutilities.
+    * Used "conda install -c conda-forge X" in the prismatic environment to install them.
