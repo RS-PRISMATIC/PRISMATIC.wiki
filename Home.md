@@ -40,3 +40,12 @@ Notes while troubleshooting workflow
 * Error "(seaborn/fiona/r-neonutilities) not found"
     * Solution: Conda Forge installed seaborn, fiona, and r-neonutilities.
     * Used "conda install -c conda-forge X" in the prismatic environment to install them.
+
+
+
+* These are the packages Dylan needed to download manually:
+    - fiona
+    - neonOS
+    - geoNEON
+    - neonUtilities
+    - ggbiplot
